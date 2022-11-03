@@ -3,7 +3,7 @@ Module to select the potentiostat to use and perform electrochemical experiments
 (CV, LSV, CA, OCP).
 
 
-## pytentiostats.Setup(model=0, path=',', folder=',', port=None, verbose=1)
+## potentiostat.Setup(model=0, path=',', folder=',', port=None, verbose=1)
 Initializes the potentiostat to use and selects folder to save data files.
 
 **Parameters**
@@ -22,8 +22,9 @@ detected but it can be selected here. CH Instruments do not use this option.
 Prints the potentiostat model, executable path and directory to save the data 
 files.
 
-## pytentiostats.Technique(text='', fileName='CV')
-Class to initialize electrochemical techniques.
+## potentiostat.Technique(text='', fileName='CV')
+Class to initialize electrochemical techniques. Only used by the techniques to 
+inherit from this class.
 
 **Parameters**
 
@@ -45,8 +46,11 @@ experiment starts and finishes.
 - *Technique.bipot(E=-0.5, sens=1e-6)*. If pytentiostats.Technique.bpot 
 is set to True, it will activate the second working electrode with the 
 specified parameters.
+- *Technique.plot()*. Plots the measured data.
 
-## pytentiostats.CV(Eini=-0.2, Ev1=0.2, Ev2=-0.2, Efin=-0.2, sr=0.1, dE=0.001, nSweeps=2, sens=1e-6, fileName='CV', header='CV')
+## potentiostat.CV(Eini=-0.2, Ev1=0.2, Ev2=-0.2, Efin=-0.2, sr=0.1, dE=0.001, nSweeps=2, sens=1e-6, fileName='CV', header='CV', resistance=0)
+Cyclic voltammetry (CV). The direction of the sweeps is: Eini > Ev1 > Ev2 >
+Efin.
 
 **Parameters**
 
@@ -60,8 +64,11 @@ specified parameters.
 - sens: *double*. [A/V] current sensitivity.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
+- resistance: *double*. [Ohms] solution resistance to perform automatic iR 
+compensation with the CHI760E. Currently it is not used by other potentiostats.
 
-## pytentiosats.LSV(Eini=-0.2, Efin=0.2, sr=0.1, dE=0.001, sens=1e-6, fileName='LSV', header='LSV')
+## potentiostat.LSV(Eini=-0.2, Efin=0.2, sr=0.1, dE=0.001, sens=1e-6, fileName='LSV', header='LSV')
+Linear sweep voltammetry (LSV). The direction of the sweep is Eini > Efin.
 
 **Parameters**
 
@@ -73,7 +80,8 @@ specified parameters.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
 
-## pytentsiostats.CA(Estep=0.2, dt=0.001, ttot=2, sens=1e-6, fileName='CA', header='CA')
+## potentiostat.CA(Estep=0.2, dt=0.001, ttot=2, sens=1e-6, fileName='CA', header='CA')
+Chronoamperometry (CA). 
 
 **Parameters**
 
@@ -84,7 +92,8 @@ specified parameters.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
 
-## pytentiostats.OCP(ttot=2, dt=0.01, fileName='OCP', header='OCP')
+## potentiostat.OCP(ttot=2, dt=0.01, fileName='OCP', header='OCP')
+Open circuit potential (OCP).
 
 **Parameters**
 
@@ -92,4 +101,20 @@ specified parameters.
 - dt: *double*. [s] time increment.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
+
+## potentiostat.NPV(Eini=0.5, Efin=-0.5, dE=0.01, tsample=0.1, twidth=0.05, tperiod=10, sens=1e-6, fileName='NPV', header='NPV performed with CHI760')
+Normal pulse voltammetry (NPV). Only available for the CHI760E.
+
+**Parameters**
+
+- Eini: *double*. [V] initial potential.
+- Efin: *double*. [V] final potential.
+- dE: *double*. [V] potential increment.
+- tsample: *double*. [s] sampling time.
+- twidth: *double*. [s] width time.
+- tperiod: *double*. [s] period time.
+- sens: *double*. [A/V] current sensitivity.
+- fileName: *str*. Name to save data file. File will be overwritten if it exists.
+- header: *str*. Header of the txt data file. Use it to include comments.
+
 
