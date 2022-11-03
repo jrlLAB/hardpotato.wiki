@@ -36,6 +36,6 @@ data = pp.load_data.CA(fileName +'.txt', folder, model)
 i = data.i
 t = data.t
 
-# Plot CV with softpotato
+# Plot CA with softpotato
 sp.plotting.plot(t, i, xlab='$t$ / s', fig=1, show=1)
 ```

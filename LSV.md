@@ -37,6 +37,6 @@ data = pp.load_data.LSV(fileName +'.txt', folder, model)
 i = data.i
 E = data.E
 
-# Plot CV with softpotato
+# Plot LSV with softpotato
 sp.plotting.plot(E, i, fig=1, show=1)
 ```
