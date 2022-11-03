@@ -1,1 +1,3 @@
-Welcome to the pypotato wiki!
+Welcome to the pypotato wiki! Here you will find the documentation on how to use
+the library, as well as some examples.
+
