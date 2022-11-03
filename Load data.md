@@ -38,7 +38,7 @@ Loads a general data file with X and Y columns.
 - x: *numpy array*. [AU] first column.
 - y: *numpy array*. [AU] rest of the columns.
 
-## pytentiotsats.CV(fileName='file', folder=',', model=0)
+## potentiostat.CV(fileName='file', folder=',', model=0)
 Loads a cyclic voltammogram data file obtained with the pytentiostat library.
 
 **Parameters**
@@ -52,7 +52,7 @@ Loads a cyclic voltammogram data file obtained with the pytentiostat library.
 - E: *numpy array*. [V] potential array.
 - i: *numpy array*. [A] current array.
 
-## pytentiotsats.LSV(fileName='file', folder=',', model=0)
+## potentiostat.LSV(fileName='file', folder=',', model=0)
 Loads a linear sweep voltammogram data file obtained with the pytentiostat library.
 
 **Parameters**
@@ -66,7 +66,7 @@ Loads a linear sweep voltammogram data file obtained with the pytentiostat libra
 - E: *numpy array*. [V] potential array.
 - i: *numpy array*. [i] current array.
 
-## pytentiotsats.CA(fileName='file', folder=',', model=0)
+## potentiostat.CA(fileName='file', folder=',', model=0)
 Loads a chronoamperogram data file obtained with the pytentiostat library.
 
 **Parameters**
@@ -80,7 +80,7 @@ Loads a chronoamperogram data file obtained with the pytentiostat library.
 - t: *numpy array*. [s] time array.
 - i: *numpy array*. [i] current array.
 
-## pytentiotsats.OCP(fileName='file', folder=',', model=0)
+## potentiostat.OCP(fileName='file', folder=',', model=0)
 Loads a chronoamperogram data file obtained with the pytentiostat library.
 
 **Parameters**
