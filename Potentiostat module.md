@@ -3,15 +3,17 @@ Module to select the potentiostat to use and perform electrochemical experiments
 (CV, LSV, CA, OCP).
 
 
-## pytentiostats.Setup(model=0, path_exe=',', folder=',', verbose=1)
+## pytentiostats.Setup(model=0, path=',', folder=',', port=None, verbose=1)
 Initializes the potentiostat to use and selects folder to save data files.
 
 **Parameters**
 
 - model: *str* or *False*. Potentiostat model to use. Accepted values: 0, 
-False, 'chi760e'
-- path_exe: *str*. Directory where the potentiostat executable is located.
+False, 'chi760e', 'chi1205b', 'emstatpico'
+- path: *str*. Directory where the potentiostat executable is located.
 - folder: *str*. Name of and existing directory where data files will be saved.
+- port: *str*. Port to be used for the emstatpico, by default it is automatically
+detected but it can be selected here. CH Instruments do not use this option.
 - verbose: *boolean*. Print information on the console. 1 by default.
 
 **Methods**
