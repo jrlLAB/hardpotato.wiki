@@ -1,5 +1,5 @@
 # Module: load_data
-Performs common operations on files created by the pytensiostat library.
+Performs common operations on files created by the pypotato library.
 
 ## potentiostat.Read(text=False, model=False)
 Reads a file created with the pytensiostat library. It is inherited by the rest of
