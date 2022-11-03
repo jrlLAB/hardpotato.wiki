@@ -3,6 +3,6 @@ the library, as well as some examples.
 
 # Modules
 
-- [potentiostat](potentiostat.md)
-- [load_data](load_data.md)
+- [potentiostat](https://github.com/jrlLAB/pypotato/wiki/Potentiostat)
+- [load_data](https://github.com/jrlLAB/pypotato/wiki/Load-data)
 
