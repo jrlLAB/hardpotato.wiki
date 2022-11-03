@@ -3,6 +3,6 @@ the library, as well as some examples.
 
 # Modules
 
-- [potentiostat](Potentiostat\ module.md)
-- [load_data](Load\ data\ module.md)
+- [potentiostat](potentiostat.md)
+- [load_data](load_data.md)
 
