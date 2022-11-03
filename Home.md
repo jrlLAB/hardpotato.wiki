@@ -6,7 +6,7 @@ the library, as well as some examples.
 - [potentiostat](https://github.com/jrlLAB/pypotato/wiki/Potentiostat)
 - [load_data](https://github.com/jrlLAB/pypotato/wiki/Load-data)
 
-# Examples
+# Examples: techniques
 
 - [Cyclic voltammetry](https://github.com/jrlLAB/pypotato/wiki/CV)
 
@@ -14,3 +14,6 @@ the library, as well as some examples.
 - [Linear sweep voltammetry](https://github.com/jrlLAB/pypotato/wiki/LSV)
 - [Open circuit potential](https://github.com/jrlLAB/pypotato/wiki/OCP)
 
+# Examples: methodologies
+
+- [Randles Sevcik](https://github.com/jrlLAB/pypotato/wiki/RandlesSevcik) 
