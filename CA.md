@@ -3,8 +3,8 @@ import pypotato as pp
 import softpotato as sp
 
 # Select the potentiostat model to use:
-model = 'chi760e'
-#model = 'chi1205b'
+#model = 'chi760e'
+model = 'chi1205b'
 #model = 'emstatpico'
 
 # Path to the chi software, including extension .exe. Negletected by emstatpico
