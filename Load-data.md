@@ -2,7 +2,7 @@
 Performs common operations on files created by the pypotato library.
 
 ## potentiostat.Read(text=False, model=False)
-Reads a file created with the pytensiostat library. It is inherited by the rest of
+Reads a file created with the pypotato library. It is inherited by the rest of
 the classes.
 
 **Methods**
