@@ -8,12 +8,11 @@ the library, as well as some examples.
 
 # Examples: techniques
 
-- [Cyclic voltammetry](https://github.com/jrlLAB/pypotato/wiki/CV)
-
-- [Chronoamperometry](https://github.com/jrlLAB/pypotato/wiki/CA)
-- [Linear sweep voltammetry](https://github.com/jrlLAB/pypotato/wiki/LSV)
-- [Open circuit potential](https://github.com/jrlLAB/pypotato/wiki/OCP)
+- [Cyclic voltammetry](https://github.com/jrlLAB/pypotato/wiki/Technique-cyclic-voltammetry)
+- [Chronoamperometry](https://github.com/jrlLAB/pypotato/wiki/Technique-chronoamperometry)
+- [Linear sweep voltammetry](https://github.com/jrlLAB/pypotato/wiki/Technique-linear-sweep-voltammetry)
+- [Open circuit potential](https://github.com/jrlLAB/pypotato/wiki/Technique-open-circuit-potential)
 
 # Examples: methodologies
 
-- [Randles Sevcik](https://github.com/jrlLAB/pypotato/wiki/RandlesSevcik) 
+- [Randles Sevcik](https://github.com/jrlLAB/pypotato/wiki/Methodology-Randles-Sevcik) 
