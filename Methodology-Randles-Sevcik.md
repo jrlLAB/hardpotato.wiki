@@ -1,3 +1,16 @@
+This example implements the Randles-Sevcik methodology. It showcases how powerful the pypotato library can be when interfaced with third party libraries. The script relies on [softpotato](https://github.com/oliverrdz/softpotato) to estimate the diffusion coefficient from the Randles-Sevcik equation, as well as to simulate the voltammograms to compare them with the experimental ones.
+
+This script performs the following operations:
+
+* Runs CVs at different scan rates
+* Loads CV data
+* Estimates the diffusion coefficient from the Randles-Sevcik equation included in [softpotato](https://github.com/oliverrdz/softpotato)
+* Estimates E0 from the peak average of all the CVs
+* Uses the estimated E0 and D as inputs to softpotato to simulate the CVs
+* Prints the values of D and E0
+* Plots the CVs, the Randles-Sevcik curves and the comparison between CVs and simulations
+
+
 ```python
 import pypotato as pp
 import numpy as np
