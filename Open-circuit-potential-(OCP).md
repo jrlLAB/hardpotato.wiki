@@ -1,3 +1,5 @@
+This example performs open circuit potential (OCP), loads the data and plots it with softpotato. By default, the data are plotted and saved in the selected folder.
+
 ```python
 import pypotato as pp
 import softpotato as sp
