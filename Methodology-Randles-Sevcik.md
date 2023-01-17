@@ -12,7 +12,7 @@ This script performs the following operations:
 
 
 ```python
-import haardpotato as hp
+import hardpotato as hp
 import numpy as np
 import matplotlib.pyplot as plt
 import softpotato as sp
