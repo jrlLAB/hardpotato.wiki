@@ -64,8 +64,16 @@ Efin.
 - sens: *double*. [A/V] current sensitivity.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
-- resistance: *double*. [Ohms] solution resistance to perform automatic iR 
-compensation with the CHI760E. Currently it is not used by other potentiostats.
+
+**Optional parameters**
+
+- qt: *int*. [s] quite time, 2 s by default. Only available on the chi1205b, 
+chi1242b, chi601e and chi760e.
+- resistance: *double*. [ohms] solution resistance to perform automatic iR 
+compensation, zero by default (no compensation). Only available on the chi601e 
+and chi760e.
+- mode: *str*. Emstat Pico mode: low_speed, high_speed, max_range. Defaults to 
+max_range.
 
 ## potentiostat.LSV(Eini=-0.2, Efin=0.2, sr=0.1, dE=0.001, sens=1e-6, fileName='LSV', header='LSV')
 Linear sweep voltammetry (LSV). The direction of the sweep is Eini > Efin.
@@ -80,6 +88,16 @@ Linear sweep voltammetry (LSV). The direction of the sweep is Eini > Efin.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
 
+**Optional parameters**
+
+- qt: *int*. [s] quite time, 2 s by default. Only available on the chi1205b, 
+chi1242b, chi601e and chi760e.
+- resistance: *double*. [ohms] solution resistance to perform automatic iR 
+compensation, zero by default (no compensation). Only available on the chi601e 
+and chi760e.
+- mode: *str*. Emstat Pico mode: low_speed, high_speed, max_range. Defaults to 
+max_range.
+
 ## potentiostat.CA(Estep=0.2, dt=0.001, ttot=2, sens=1e-6, fileName='CA', header='CA')
 Chronoamperometry (CA). 
 
@@ -91,6 +109,16 @@ Chronoamperometry (CA).
 - sens: *double*. [V/A] current sensitivity.
 - fileName: *str*. Name to save data file. File will be overwritten if it exists.
 - header: *str*. Header of the txt data file. Use it to include comments.
+
+**Optional parameters**
+
+- qt: *int*. [s] quite time, 2 s by default. Only available on the chi1205b, 
+chi1242b, chi601e and chi760e.
+- resistance: *double*. [ohms] solution resistance to perform automatic iR 
+compensation, zero by default (no compensation). Only available on the chi601e 
+and chi760e.
+- mode: *str*. Emstat Pico mode: low_speed, high_speed, max_range. Defaults to 
+max_range.
 
 ## potentiostat.OCP(ttot=2, dt=0.01, fileName='OCP', header='OCP')
 Open circuit potential (OCP).
