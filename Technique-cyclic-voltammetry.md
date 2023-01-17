@@ -35,7 +35,7 @@ cv = hp.potentiostat.CV(Eini, Ev1,Ev2, Efin, sr, dE, nSweeps, sens, fileName, he
 cv.run()
 
 # Load recently acquired data
-data = pp.load_data.CV(fileName +'.txt', folder, model)
+data = hp.load_data.CV(fileName +'.txt', folder, model)
 i = data.i
 E = data.E
 
